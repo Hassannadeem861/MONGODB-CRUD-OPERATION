@@ -5,8 +5,8 @@
   "main": "server.mjs",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.mjs",
-    "dev": "nodemon server.mjs"
+    "start": "node init && node server.mjs",
+    "dev": "node init && nodemon server.mjs"
   },
   "author": "Hassan Nadeem",
   "license": "ISC",
